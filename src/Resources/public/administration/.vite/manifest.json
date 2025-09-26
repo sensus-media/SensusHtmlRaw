@@ -1,0 +1,11 @@
+{
+  "main.js": {
+    "file": "assets/sensus-html-raw-DRnFIyAu.js",
+    "name": "sensus-html-raw",
+    "src": "main.js",
+    "isEntry": true,
+    "css": [
+      "assets/sensus-html-raw-CcsKLTov.css"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "base": "/bundles/sensushtmlraw/administration/",
+  "entryPoints": {
+    "sensus-html-raw": {
+      "css": [
+        "/bundles/sensushtmlraw/administration/assets/sensus-html-raw-CcsKLTov.css"
+      ],
+      "dynamic": [],
+      "js": [
+        "/bundles/sensushtmlraw/administration/assets/sensus-html-raw-DRnFIyAu.js"
+      ],
+      "legacy": false,
+      "preload": []
+    }
+  },
+  "legacy": false,
+  "metadatas": {},
+  "version": [
+    "7.1.0",
+    7,
+    1,
+    0
+  ],
+  "viteServer": null
+}

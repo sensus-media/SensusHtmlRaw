@@ -1,0 +1,40 @@
+{
+    "name": "sensus/html-raw",
+    "type": "shopware-platform-plugin",
+    "description": "Sensus HTML Raw",
+    "license": "proprietary",
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "Sensus Media // NEW WORK DIGITAL GmbH",
+            "homepage": "https://www.sensus-media.de"
+        }
+    ],
+    "require": {
+        "shopware/core": "6.6.*|6.7.*",
+        "php": ">=8.2"
+    },
+    "extra": {
+        "shopware-plugin-class": "Sensus\\HtmlRaw\\SensusHtmlRaw",
+        "copyright": "(c) NEW WORK DIGITAL GmbH",
+        "label": {
+            "de-DE": "HTML Raw",
+            "en-GB": "HTML Raw"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Sensus\\HtmlRaw\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Sensus\\HtmlRaw\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "symfony/runtime": false
+        }
+    }
+}

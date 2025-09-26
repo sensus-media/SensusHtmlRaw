@@ -1,0 +1,20 @@
+<div class="sw-cms-el-sensus-config-html">
+    <sw-alert variant="warning">
+        {{ $tc('sw-cms.elements.html.config.warning') }}
+    </sw-alert>
+
+    <sw-code-editor
+        :label="$tc('sw-cms.elements.sensusHtmlRaw.config.label.html')"
+        :value="element.config.html.value"
+        :set-focus="true"
+        @update:value="onInputHtml"
+        @blur="onBlurHtml"
+    />
+
+    <sw-code-editor
+        :label="$tc('sw-cms.elements.sensusHtmlRaw.config.label.javaScript')"
+        :value="element.config.javaScript.value"
+        @update:value="onInputJavaScript"
+        @blur="onBlurJavaScript"
+    />
+</div>

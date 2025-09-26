@@ -1,0 +1,22 @@
+.sw-cms-el-sensus-config-html {
+    .sw-code-editor {
+        .sw-field {
+            margin-bottom: 22px;
+
+            .sw-code-editor__editor {
+                height: 400px;
+            }
+        }
+    }
+
+    .sw-alert {
+        .sw-icon {
+            left: 15px;
+            top: 12px;
+        }
+
+        &__body {
+            padding: 10px 10px 10px 50px;
+        }
+    }
+}

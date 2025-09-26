@@ -1,0 +1,20 @@
+{
+    "sw-cms": {
+        "blocks": {
+            "sensusHtmlRaw": {
+                "label": "HTML (splitted)"
+            }
+        },
+        "elements": {
+            "sensusHtmlRaw": {
+                "label": "HTML (splitted)",
+                "config": {
+                    "label": {
+                        "html": "HTML",
+                        "javaScript": "JavaScript"
+                    }
+                }
+            }
+        }
+    }
+}

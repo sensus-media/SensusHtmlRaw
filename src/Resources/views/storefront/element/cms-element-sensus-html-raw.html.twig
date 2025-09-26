@@ -1,0 +1,7 @@
+{% block element_sensus_html_raw %}
+    <div class="cms-element-{{ element.type }}">
+        {% block element_html_inner %}
+            {{ element.data.content|raw }}
+        {% endblock %}
+    </div>
+{% endblock %}

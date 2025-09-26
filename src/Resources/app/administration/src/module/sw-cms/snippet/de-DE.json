@@ -1,0 +1,20 @@
+{
+  "sw-cms": {
+    "blocks": {
+      "sensusHtmlRaw": {
+        "label": "HTML (getrennt)"
+      }
+    },
+    "elements": {
+      "sensusHtmlRaw": {
+        "label": "HTML (getrennt)",
+        "config": {
+          "label": {
+            "html": "HTML",
+            "javaScript": "JavaScript"
+          }
+        }
+      }
+    }
+  }
+}
